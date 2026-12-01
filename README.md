@@ -18,7 +18,7 @@
 
 ###
 
-<p align="left">- Godot game for people with no tech experience<br>- Simple Discord bots<br>- Personal website for finance tracking and statistics<br>- Webuntis Desktop App client with customization options</p>
+<p align="left">- Godot game for people with no tech experience<br>- Simple Discord bots<br>- Personal website for finance tracking and statistics<br>- Webuntis Desktop App client with customization options<br>- Work time tracker with time management features</p>
 
 ###
 
