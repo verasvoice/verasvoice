@@ -1,4 +1,4 @@
-<h1 align="left">Hey 👋 I'm Veras Voice</h1>
+<h1 align="left">Hey I'm Veras Voice</h1>
 
 ###
 
@@ -6,23 +6,45 @@
 
 ###
 
-<h3 align="left">ℹ️ About me</h3>
+<h3 align="left">About me</h3>
 
 ###
 
-<p align="left">- Third-year apprentice (paused) 📚<br>- Goth 💜<br>- Germany 🇩🇪<br>- Creating bugs since 2022 🐛</p>
+<p align="left">
+  - Third-year apprentice (paused)
+  <br>
+  - Goth (Siouxsie <3)
+  <br>
+  - German 🇩🇪
+  <br>
+  - Autistic
+  <br>
+  - Creating bugs since 2022
+  <br>
+  - Interested in privacy concepts such as GrapheneOS
+</p>
 
 ###
 
-<h3 align="left">🔧 I have worked on</h3>
+<h3 align="left">More interesting stuff I have worked on</h3>
 
 ###
 
-<p align="left">- Godot game for people with no tech experience<br>- Simple Discord bots<br>- Personal website for finance tracking and statistics<br>- Webuntis Desktop App client with customization options<br>- Work time tracker with time management features</p>
+<p align="left">
+  - Godot game for people with no tech experience
+  <br>
+  - Simple Discord bots
+  <br>
+  - Personal website for finance tracking and statistics
+  <br>
+  - Webuntis Desktop App client with customization options, notifications and such
+  <br>
+  - Work time tracker with time management features for my partner
+</p>
 
 ###
 
-<h3 align="left">📚 I want to learn</h3>
+<h3 align="left">I want to learn</h3>
 
 ###
 
@@ -35,7 +57,19 @@
 
 ###
 
-<h3 align="left">✨ Things I've worked with already</h3>
+<h3 align="left">Projects I plan to work on</h3>
+
+###
+
+<div align="left">
+  - Non-verbal communication app aimed towards autistic people
+  <br>
+  - Idle game themed around chess
+</div>
+
+###
+
+<h3 align="left">Things I've worked with already</h3>
 
 ###
 
@@ -56,13 +90,9 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="godot logo"  />
   <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elixir/elixir-original.svg" height="40" alt="elixir logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elixir/elixir-original.svg" height="40" alt="elixir logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phoenix/phoenix-original.svg" height="40" alt="phoenix logo"  />
-</div>
-
-###
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=verasvoice&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
 </div>
